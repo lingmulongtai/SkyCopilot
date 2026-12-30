@@ -8,7 +8,7 @@ SkyCopilot connects your Discord account to your Minecraft profile, fetches live
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![discord.py 2.3+](https://img.shields.io/badge/discord.py-2.3%2B-5865F2?logo=discord&logoColor=white)](https://discordpy.readthedocs.io/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-pytest-orange?logo=pytest)](tests/)
 
 </div>
@@ -227,5 +227,5 @@ SkyCopilot extracts the following fields from the SkyCrypt API response and inje
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MITNC-1.1 License](LICENSE).
 
